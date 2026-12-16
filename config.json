@@ -1,0 +1,14 @@
+{
+  "gemini": {
+    "apiKey": "AQ.Ab8RN6JVB4Bm1CF9hH10g4-2P4KVoH3bRoYxF6vq22iwU1qwMw",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "firebase": {
+    "apiKey": "AIzaSyA108T7I4_bqFow1GUye9Z5-Iv62iIMCXc",
+    "authDomain": "satanxd-global-chat.firebaseapp.com",
+    "projectId": "satanxd-global-chat",
+    "appId": "1:990211157205:web:d3ac49b206b3238668065c",
+    "storageBucket": "satanxd-global-chat.firebasestorage.app",
+    "messagingSenderId": "990211157205"
+  }
+}
